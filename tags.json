@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "jetz",
+  "kind": "effect",
+  "style": "modulation",
+  "family": "Mod",
+  "tags": ["flanger", "bbd", "filter", "pedal-style", "circuit-bent"],
+  "clap": ["audio-effect", "flanger", "stereo"],
+  "vst3": "Fx|Modulation"
+}

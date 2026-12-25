@@ -1,0 +1,29 @@
+{
+  "name": "Jetz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Jetz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "JETZ",
+  "knobs": [
+    { "parameter": 3, "label": "Rate" },
+    { "parameter": 2, "label": "Range" },
+    { "parameter": 1, "label": "Color" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 4, "label": "Matrix" },
+    { "parameter": 7, "label": "Mix" },
+    { "parameter": 6, "label": "Manual" }
+  ],
+  "file32": "VST/jetz-arm32.so",
+  "file64": "VST/jetz-arm64.so",
+  "description": "A sweet, metallic bucket-brigade flanger: a clock-shaped sweep, strong feedback and a hand-set filter mode.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
